@@ -1,0 +1,41 @@
+STRING : String is a datatype that store a sequence of charecters .
+         It has immutable .
+
+immutable : It mean , It cannot change .
+
+escape sequenc charecters = kuch special charecter hota hai ye code ko format karte hai .(\n)(\t)
+
+basic Operation : 
+
+1.Concatination : str1 + str2 = str1str2(do string ke jod ne ko operation ko Concatination kehetai hai).
+
+Indexing: peticular position or number .
+          indexing form me hum charecter ko access kar sakte hai manupulate nehi karsakte .
+
+
+SLICING : Accessing part of string .
+
+syntax : str[start idx : end idx]
+
+String Function :
+
+str.endswith() : returns true if string ends with substr .
+str.capitalize() : capitalize 1st charecter .
+str.replace(old, new) : replace all occurences of old with new .
+str.find() : return 1st Index of 1st occurence .
+str.count() : counts the occurence of substr in string .
+
+CONDITIONAL STATEMENT :
+
+1. if-elif-else (SYNTAX): Rules of programing .
+  
+   if(condition) :
+     Statement1
+    elif(condition) : 
+     Statement2
+    else:
+     StatementN
+
+indetation = use the foure space of use conditional statement .
+
+nesting

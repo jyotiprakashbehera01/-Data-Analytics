@@ -1,0 +1,64 @@
+Programing :
+code :
+Translator : It has convert high level language to low level language ang convert metchine level lanuage .
+
+             It has tow type : 1. Compiler : 
+                                           
+                               2. Interpreter
+
+
+Python : Python as high level language .
+         It has Interpreter language .
+         It has simple and easy to under stand .
+         It has free and open source .
+         It has portable language .
+         Python is a case sencitive language .
+
+
+Pyton Charecter Set : Letter - A-Z, a-z.
+                      Digit - 0-9.
+                      Special Symbols - +,- etc .
+                      Whitespace - Blank Space, tab, carriage return, formfeed .
+                      Outer Charecter - Python can processs all ASCII and Unicode charecters as part of data or literals .
+
+VARIABLE : Variable is a name given to a memory location in a progam .
+syntax : variable = Value .
+         name = "jyoti"
+         age = 21 
+         price = 200000 
+
+String : word, sentence, multiple word write in double cout "" is called string .
+
+Rule for Identifier : It has content name , number and _ .
+                      It cannot content special charecter .
+                      It has use no but not in starting .
+                      Identifier can be eany length .
+
+Data Type : integers : +, -, 0
+            String : ".....", '.....'
+            Float : 3.00, 9.00
+            Boolean : true, false 
+            None : a = none 
+
+Key word : Key word is the reserved word in  Python .
+
+Coment In Python : # Single Coment 
+                   """ Multi line Coment """
+
+Types Of Opperater : A Opperater is a Symbols that perform a certen operation between opersnd .
+                   - Aerathmatic Opperater : (+, -, *, /, %, **)
+                   - Relational / Compareson Opperater : (==, =!, < , > , <=, >=) 
+                   - Assingment Opperater : (=, +=, -=, /=, %=, **=)
+                   - Logical Opperater : (not, and, or)
+
+Type Conversion : one-type variable convert anoter-type variable called type covertion .
+                  Mainly it has two type : 1. Conversion : 
+                                           - Python type Conversion automatically .
+                                           2. Casting : 
+                                           - Manually convert them .
+
+Input In Python : input()statement is used to accept value (usin keybord) frome user .
+                  input() result is allways string .
+                  int(input()) # int
+                  Float(input()) # Float
+

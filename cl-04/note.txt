@@ -1,0 +1,40 @@
+DIctionary & Set :
+
+DIctionary :
+-- DIctionary are use to store data in key : value pairs .
+-- They are unordered(konse chis 1st or last me ata hai) .
+-- They have no nidex .
+-- They are mutable(changeable).
+-- It has does not allow duplicate .
+-- It has also store list and tuple .
+
+Nested DIctionary : 
+-- DIctionary inside another DIctionary .
+  
+Methods :
+
+myDict.keys() # return all key .
+myDict.value() # return all the value .
+myDict.items() # return all (key, value) pairs are tuples .
+myDict.get("key") # return the key according to value .
+myDict.update(newDict) # Insert the specified items to the DIctionary .
+
+
+Set in Python :
+-- Set is the collection of the unordered items .
+-- set are mutable (hasebel value).
+-- Each element in the set must be unique & immutable .
+-- Set cannot store list and tuples .
+-- It has ignor duplecate items .
+-- It has not allow duplecate .
+
+Set Methods :
+
+set.add(el) # adds on element .
+set.remove(el) # remove the element an .
+set.clear() # empties the set .
+set.pop() # removes a random value .
+
+set.union(set2) # combines bothe set and value and return new .
+set.intersection(set2) # combines common values & return new .
+

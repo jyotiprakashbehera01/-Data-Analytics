@@ -1,0 +1,41 @@
+LIST AND TUPPLE :
+
+LIST in Python :
+-- List in built in data type that store values .
+-- It can store different type of data type .
+-- It use [] .
+-- syntax : student1 = ["jyoti", 21, 70.0, "male"]
+-- List are muteble in python .
+-- muteble : It mean change .
+
+List SLICING : 
+-- similar to string sclicing .
+-- syntax : list_name[starting_idx : ending_idx] 
+   when it has ending index is not include .
+
+List Method : 
+
+list = [2, 1, 3]
+list.append(4)  # It add on listr on last .
+list.sort()  # It sort on assending prder .
+list.sort(reverse=True)  # arrange on desending order .
+list.reverse()  #
+list.insert(1, 5)
+list.remove(1) # It remove fast occurance of index .
+list.pop(1) # It remove element of an index .
+
+
+TUPPLE in Python : 
+-- It has built in data type that lets us creat immutable sequence of values .
+-- It use () 
+tup = (1, 4, 5, 7, 2, 5)
+
+Tuple SLICING : similar to list or string .
+
+Tuple Method :
+
+
+tup = (1, 6, 3, 9)
+print(tup)
+print(tup.index(3))  # It has return the index of fast occurance .
+print(tup.count(6))  # Count total occurance .

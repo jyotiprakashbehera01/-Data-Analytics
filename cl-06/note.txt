@@ -1,0 +1,32 @@
+ch-06
+Function & Recursion in Python :
+
+Function :
+-- block of statements that perform a specific task .
+-- It has reduce redundancy .
+
+syntax :
+-- def func_name(param1, param2..):
+   # some work
+   return val
+   Func_name(arg1, arg2...) # Function call 
+
+-- Function are two type in python.
+   1. Built-in Functions
+      - print()
+      - len()
+      - type()
+      - range()
+
+   2. User defined Functions
+      - those function write programer is call user defind function .
+
+Default parameters :
+-- assing a default value to parameter, which is used to no argument passed.
+
+
+Recursion :
+-- When a function called repitedly called recursion.
+
+Call Stack :
+-- function ouper function ko call karna callstack kehete hai .

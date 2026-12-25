@@ -1,0 +1,89 @@
+CH-07
+FILE INPUT AND OUTPUT IN PYTHON :
+......................................
+
+File i/o :
+-- Python can be used to perform operation on a file.(read & write data)
+-- file can store SSD / HDD .
+
+Type :
+
+1. Text File : .txt, .docx, .log etc.
+2. Binary Files : .mp4, .mov, .png, .jpeg etc.
+
+RAM : Random access memory .
+      RAM are voletile .(data are not save)
+      
+some basice operation :
+.......................
+
+Open, Read & Close File :
+-- When we have open a file before reading & writing.
+
+Syntax :
+
+f = open("file_name", "mode")
+
+ex = file_name = sample.txt 
+                 demo.docx
+     mode = r : read mode
+            w : write mode
+
+data = f.read()
+f.close()
+
+moode's :
+
+"r" = open for reading(default).
+"w" = open for writing, truncating the file first.
+"x" = create a new file and open it for writing.
+"a" = open for writing, appending to the end of the file if it exists.
+"b" = binary mode.
+"t" = text mode(default).
+"+" = open a disk file for updating(reading and writing).
+"r+" = read + write (pointer start) -- no truncket 
+"w+" = read + write () -- It has truncket all data .
+"a+" = read + write (pointer end) -- It has no truncket .
+
+
+
+Reading a file :
+
+data = f.read() # read entier file .
+data = f.readline() # reads one line at a time .
+
+Emptyline = jab data khatam ho jaye or hum ouse read kar neko bole to bo empty line dega .
+
+
+WSriting to a File :
+
+f = open("demo.txt", "w")
+f.write("This is the over write the line") # Overwrite the entier file .
+(It has over write the line)
+
+f = open("demo.txt", "a")
+f.write("This is the over write the line") # add to the file .
+(It has add at the end)
+
+With Syntax :
+
+with open("file name", "operation") as f: 
+         data = f.read()
+
+-- with syntax are auto-matically close file.
+
+Deleting the file :
+
+-- using the module .
+-- Module : It has a code library 
+            Is the file written by another programer that generally has a function we can use .
+syntax :
+
+import os 
+os.remove( file name )
+
+when i install module :
+syntax :  pip install module_name .
+
+
+
